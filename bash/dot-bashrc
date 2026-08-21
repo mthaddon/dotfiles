@@ -118,3 +118,4 @@ if ! shopt -oq posix; then
 fi
 
 export LC_ALL=en_GB.UTF-8
+. "$HOME/.cargo/env"

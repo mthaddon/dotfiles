@@ -25,6 +25,9 @@ Plugin 'pangloss/vim-javascript'
 " vim-prettier
 Plugin 'prettier/vim-prettier'
 
+" vim-blade
+Plugin 'jwalton512/vim-blade'
+
 " All of your Plugins must be added before the following line
 call vundle#end()            " required
 
