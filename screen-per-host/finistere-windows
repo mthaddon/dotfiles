@@ -9,7 +9,7 @@ screen -t akm-code 4 bash -ic 'HISTFILE=~/.bash_history.${WINDOW} bash'
 screen -t akm-git 5 bash -ic 'HISTFILE=~/.bash_history.${WINDOW} bash'
 screen -t akm-shell 6 bash -ic 'HISTFILE=~/.bash_history.${WINDOW} bash'
 screen -t akm-serve 7 bash -ic 'HISTFILE=~/.bash_history.${WINDOW} bash'
-screen -t sam 8 ssh 192.168.0.100
+screen -t sam 8 lxc exec sam su - ubuntu
 
 # For new windows
 chdir /home/mthaddon
